@@ -1,0 +1,6 @@
+{
+  "name": "نواة للأعمال | Nawa Business Suite",
+  "description": "منصة موحدة لإدارة الأعمال والإنتاجية الرقمية — A unified business management and digital productivity SaaS platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
